@@ -1,9 +1,9 @@
-#ResetNet-18 CIFAR-10 Implementation
+# ResetNet-18 CIFAR-10 Implementation
 
-##Objective
+## Objective
 This projects implements a ResNet-18 architecture from scratch using Pytorch to classify the CIFAR-10 dataset. The goal is to demonastrate an understanding and the vanishing gradient problem.
 
-##Implementation Details
+## Implementation Details
 -**Architecture**: Custom ResNet-18 modified for 32x32 images(initial 7x7 conv replaced with 3x3, no MaxPool).
 -**Data Augmentation**: Random cropping (padding=4) and Horizontal Flipping,
 -**Hyperparameters**:
